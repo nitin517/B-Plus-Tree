@@ -156,8 +156,6 @@ Create `.git/hooks/pre-commit`:
 ### **Badges in README:**
 
 The badges will automatically update:
-- [![CI](https://github.com/user/repo/workflows/CI/badge.svg)](link) - Shows build status
-- [![CodeQL](https://github.com/user/repo/workflows/CodeQL/badge.svg)](link) - Shows security status
 
 ## 🚀 **Testing Strategy**
 
